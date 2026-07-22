@@ -1,0 +1,134 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.page {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.hero,
+.benefits {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.hero {
+  padding: var(--space-xl);
+  background:
+    linear-gradient(180deg, rgba(109, 0, 18, 0.26), rgba(59, 0, 8, 0.82)),
+    var(--color-dark-crimson);
+  border: 1px solid rgba(201, 201, 201, 0.08);
+  box-shadow: var(--shadow-panel);
+}
+
+.copy,
+.formCard,
+.benefitCard {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.eyebrow,
+.formHeading {
+  margin: 0;
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  max-width: 10ch;
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.description,
+.benefitBody {
+  margin: 0;
+  line-height: 1.75;
+  color: rgba(234, 234, 234, 0.82);
+}
+
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.submitButton {
+  min-height: 3rem;
+  width: fit-content;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid rgba(201, 201, 201, 0.52);
+  background: linear-gradient(180deg, #8e001b 0%, var(--color-blood-red) 100%);
+  color: var(--color-bone-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  @include interactive-transition;
+}
+
+.submitButton:hover:enabled {
+  transform: translateY(-1px);
+  box-shadow: 0 0.9rem 1.8rem rgba(0, 0, 0, 0.24);
+}
+
+.submitButton:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.successState {
+  margin: 0;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(201, 201, 201, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(234, 234, 234, 0.82);
+  line-height: 1.7;
+}
+
+.formGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+.metric {
+  margin: 0;
+  color: var(--color-bone-white);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.benefitTitle {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+@include respond-up(md) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(20rem, 30rem);
+    align-items: start;
+  }
+
+  .formGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

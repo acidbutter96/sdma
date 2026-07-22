@@ -1,0 +1,42 @@
+$black-abyss: #050505;
+$blood-red: #6d0012;
+$dark-crimson: #3b0008;
+$chrome-silver: #c9c9c9;
+$bone-white: #eaeaea;
+$ash-gray: #1a1a1a;
+$border-dark: #262626;
+$panel-dark: #0b090a;
+$panel-elevated: #120f10;
+$muted-copy: #9b8f8a;
+$accent-glow: rgba(176, 0, 33, 0.24);
+
+:root {
+  --color-black-abyss: #050505;
+  --color-blood-red: #6d0012;
+  --color-dark-crimson: #3b0008;
+  --color-chrome-silver: #c9c9c9;
+  --color-bone-white: #eaeaea;
+  --color-ash-gray: #1a1a1a;
+  --color-border-dark: #262626;
+  --color-panel-dark: #0b090a;
+  --color-panel-elevated: #120f10;
+  --color-muted-copy: #9b8f8a;
+  --color-accent-glow: rgba(176, 0, 33, 0.24);
+  --color-border-strong: rgba(233, 234, 234, 0.14);
+  --color-border-soft: rgba(233, 234, 234, 0.08);
+  --color-surface-overlay: rgba(255, 255, 255, 0.02);
+  --shadow-panel: 0 22px 54px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 42px rgba(109, 0, 18, 0.22);
+  --radius-sm: 0.35rem;
+  --radius-md: 0.65rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999px;
+  --space-2xs: 0.375rem;
+  --space-xs: 0.625rem;
+  --space-sm: 0.875rem;
+  --space-md: 1.25rem;
+  --space-lg: 1.75rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+}

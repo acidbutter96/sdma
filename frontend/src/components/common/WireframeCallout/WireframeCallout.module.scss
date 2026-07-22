@@ -1,0 +1,45 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.callout {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 85%, rgba(109, 0, 18, 0.28), transparent 36%),
+    linear-gradient(180deg, rgba(59, 0, 8, 0.2), rgba(5, 5, 5, 0.9)),
+    var(--color-panel-dark);
+  border: 1px solid rgba(176, 0, 33, 0.32);
+  box-shadow: var(--shadow-panel);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.55rem;
+  line-height: 1.02;
+  color: var(--color-bone-white);
+}
+
+.body {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.action {
+  width: fit-content;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid rgba(201, 201, 201, 0.5);
+  color: var(--color-bone-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  @include interactive-transition;
+}
+
+.action:hover {
+  transform: scale(1.02);
+  background: rgba(255, 255, 255, 0.04);
+}

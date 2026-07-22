@@ -1,0 +1,168 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.hero {
+  position: relative;
+  display: grid;
+  gap: 1.75rem;
+  padding: 1.5rem;
+  overflow: hidden;
+  min-height: min(84vh, 53rem);
+  background:
+    linear-gradient(180deg, rgba(3, 3, 3, 0.42), rgba(3, 3, 3, 0.82)),
+    linear-gradient(135deg, rgba(59, 0, 8, 0.6), rgba(5, 5, 5, 0.22)),
+    #030303;
+  border: 1px solid var(--color-border-soft);
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 18% -8% auto -8%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 201, 201, 0.18), transparent);
+  transform: rotate(-7deg);
+}
+
+.hero::after {
+  inset: 34% -8% auto -8%;
+  transform: rotate(9deg);
+}
+
+.bloodHaze {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 46%;
+  background: radial-gradient(circle at top, rgba(109, 0, 18, 0.34), transparent 72%);
+  filter: blur(26px);
+}
+
+.wrapper {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+  min-height: 100%;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.85rem;
+  align-content: end;
+  max-width: 41rem;
+  padding-top: 3rem;
+}
+
+.heroTitle {
+  max-width: 10.5ch;
+  font-size: clamp(3.55rem, 6.2vw, 6rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+}
+
+.heroCopy {
+  max-width: 31rem;
+  font-size: clamp(0.94rem, 1.25vw, 1.05rem);
+  line-height: 1.6;
+  color: var(--color-muted-copy);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+.primaryAction,
+.secondaryAction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.875rem;
+  padding: 0.85rem 1.2rem;
+  border: 1px solid transparent;
+  color: var(--color-bone-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  @include interactive-transition;
+}
+
+.primaryAction {
+  background: linear-gradient(180deg, #8e001b 0%, var(--color-blood-red) 100%);
+  border-color: #b00021;
+}
+
+.secondaryAction {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(201, 201, 201, 0.52);
+}
+
+.primaryAction:hover,
+.secondaryAction:hover {
+  transform: scale(1.02);
+}
+
+.mediaWrap {
+  position: relative;
+  min-height: 26rem;
+  isolation: isolate;
+}
+
+.mediaStage {
+  min-height: 100%;
+}
+
+.crossAccent {
+  position: absolute;
+  top: 16%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.heroMedia {
+  min-height: 100%;
+}
+
+.mediaOverlay,
+.mediaGrain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.mediaOverlay {
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(5, 5, 5, 0.05), rgba(5, 5, 5, 0.5)),
+    radial-gradient(circle at top, rgba(109, 0, 18, 0.16), transparent 38%);
+}
+
+.mediaGrain {
+  z-index: 1;
+  opacity: 0.14;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 4px 4px;
+  mix-blend-mode: soft-light;
+}
+
+@include respond-up(lg) {
+  .hero {
+    padding: 2rem 2.5rem 2.5rem;
+  }
+
+  .wrapper {
+    grid-template-columns: minmax(0, 0.95fr) minmax(23rem, 34rem);
+  }
+
+  .content {
+    padding-top: 5rem;
+  }
+}

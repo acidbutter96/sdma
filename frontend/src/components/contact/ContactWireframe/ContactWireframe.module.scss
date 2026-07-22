@@ -1,0 +1,110 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.page {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.hero {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.copy,
+.channelGrid,
+.channelCard,
+.formCard {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.eyebrow,
+.formHeading {
+  margin: 0;
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 0.96;
+  text-transform: uppercase;
+}
+
+.description,
+.channelBody {
+  margin: 0;
+  max-width: 42ch;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.channelTitle {
+  margin: 0;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.submitButton {
+  min-height: 3rem;
+  width: fit-content;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid rgba(201, 201, 201, 0.52);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--color-bone-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  @include interactive-transition;
+}
+
+.submitButton:hover:enabled {
+  transform: translateY(-1px);
+  border-color: rgba(176, 0, 33, 0.42);
+  background: rgba(109, 0, 18, 0.12);
+}
+
+.submitButton:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.successState {
+  margin: 0;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(201, 201, 201, 0.16);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--color-muted-copy);
+  line-height: 1.7;
+}
+
+.formGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+@include respond-up(md) {
+  .hero {
+    grid-template-columns: minmax(0, 0.9fr) minmax(20rem, 1.1fr);
+    align-items: start;
+  }
+
+  .channelGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .formGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

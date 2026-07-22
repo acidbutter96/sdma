@@ -1,0 +1,28 @@
+.split {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.panel {
+  display: grid;
+  gap: 0.9rem;
+  min-height: 260px;
+  padding: 1.35rem;
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(180deg, rgba(109, 0, 18, 0.12), rgba(5, 5, 5, 0)),
+    var(--color-panel-elevated);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.3rem;
+  color: var(--color-bone-white);
+}
+
+.body {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}

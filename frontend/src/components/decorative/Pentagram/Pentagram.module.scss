@@ -1,0 +1,18 @@
+.symbol {
+  color: rgba(201, 201, 201, 0.26);
+  animation: pentagramDrift 9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes pentagramDrift {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: rotate(-2deg) translateY(0);
+  }
+
+  50% {
+    opacity: 0.42;
+    transform: rotate(2deg) translateY(-0.25rem);
+  }
+}

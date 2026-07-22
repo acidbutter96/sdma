@@ -1,0 +1,27 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.card {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.1rem;
+  @include panel-surface;
+}
+
+.title,
+.value {
+  margin: 0;
+}
+
+.title {
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.value {
+  color: var(--color-bone-white);
+  font-size: 1.6rem;
+  font-weight: 700;
+}

@@ -1,0 +1,103 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.page {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.hero,
+.materials {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.heroCopy {
+  display: grid;
+  gap: var(--space-md);
+  align-content: start;
+}
+
+.eyebrow,
+.stageLabel {
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title,
+.subheading,
+.stageTitle {
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.title {
+  max-width: 11ch;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 0.95;
+}
+
+.subheading {
+  font-size: 1.35rem;
+  line-height: 1.15;
+}
+
+.stageTitle {
+  font-size: 1.15rem;
+  line-height: 1.15;
+}
+
+.description,
+.stageBody,
+.heroNote p {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.heroPanel {
+  align-content: start;
+}
+
+.heroMedia {
+  min-height: 22rem;
+}
+
+.heroNote {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.heroNote strong {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.stageGrid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.stageCard,
+.materialCard {
+  min-height: 100%;
+}
+
+@include respond-up(md) {
+  .hero {
+    grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr);
+    align-items: stretch;
+  }
+
+  .stageGrid,
+  .materials {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .materials {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

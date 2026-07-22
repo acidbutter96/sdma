@@ -1,0 +1,28 @@
+.metrics {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.metric {
+  display: grid;
+  gap: 0.55rem;
+  padding: 1.15rem;
+  border: 1px solid var(--color-border-soft);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.value {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--color-bone-white);
+}
+
+.label {
+  margin: 0;
+  line-height: 1.4;
+  color: var(--color-muted-copy);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.74rem;
+}

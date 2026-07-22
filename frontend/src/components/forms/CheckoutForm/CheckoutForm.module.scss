@@ -1,0 +1,23 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.form {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.error {
+  margin: 0.4rem 0 0;
+  color: #ff9e9e;
+  font-size: 0.82rem;
+}
+
+@include respond-up(md) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,145 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(20px);
+  background: rgba(5, 5, 5, 0.82);
+  border-bottom: 1px solid var(--color-border-soft);
+}
+
+.inner {
+  width: min(1320px, calc(100% - 2rem));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 0;
+}
+
+.brand {
+  position: relative;
+  display: inline-grid;
+  gap: 0.35rem;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--color-bone-white);
+  text-decoration: none;
+}
+
+.brandWord {
+  display: inline-block;
+  letter-spacing: 0.14em;
+}
+
+.brandLine {
+  display: block;
+  width: 100%;
+  height: 1px;
+  transform-origin: left center;
+  background: linear-gradient(90deg, rgba(176, 0, 33, 0), rgba(176, 0, 33, 0.9) 38%, rgba(255, 244, 214, 0.76));
+  box-shadow: 0 0 16px rgba(176, 0, 33, 0.32);
+}
+
+.menuButton {
+  justify-self: end;
+}
+
+.utilityLinks {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 0.75rem;
+}
+
+.nav {
+  grid-column: 1 / -1;
+  display: none;
+}
+
+.navOpen {
+  display: block;
+}
+
+.navigation {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 1.25rem 0 0;
+  list-style: none;
+}
+
+.enterLink {
+  display: none;
+}
+
+.cartTrigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid rgba(201, 201, 201, 0.4);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--color-bone-white);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  @include interactive-transition;
+  @include focus-ring;
+}
+
+.cartTrigger:hover {
+  transform: scale(1.02);
+}
+
+@include respond-up(md) {
+  .inner {
+    grid-template-columns: auto 1fr auto;
+    gap: 1.5rem;
+  }
+
+  .menuButton {
+    display: none;
+  }
+
+  .nav {
+    display: block;
+    grid-column: auto;
+  }
+
+  .navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem;
+    padding: 0;
+  }
+
+  .enterLink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    min-width: 8.25rem;
+    padding: 0.75rem 0.95rem;
+    border: 1px solid #b00021;
+    background: linear-gradient(180deg, #8e001b 0%, var(--color-blood-red) 100%);
+    color: var(--color-bone-white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    @include interactive-transition;
+    @include focus-ring;
+  }
+
+  .enterLink:hover {
+    transform: scale(1.02);
+    box-shadow: var(--shadow-glow);
+  }
+}

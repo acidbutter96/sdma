@@ -1,0 +1,39 @@
+.summary,
+.items {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.eyebrow,
+.meta {
+  margin: 0;
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.item,
+.total {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.name,
+.meta {
+  margin: 0;
+}
+
+.name {
+  color: var(--color-bone-white);
+  font-weight: 700;
+}
+
+.total {
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border-soft);
+  color: var(--color-bone-white);
+}

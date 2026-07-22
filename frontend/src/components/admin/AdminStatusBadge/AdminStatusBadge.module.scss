@@ -1,0 +1,33 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--color-border-soft);
+  color: var(--color-bone-white);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.available,
+.published,
+.approved,
+.finished,
+.answered {
+  border-color: rgba(201, 201, 201, 0.34);
+}
+
+.bespoke,
+.draft,
+.in_review,
+.budget_sent,
+.in_progress,
+.read {
+  border-color: rgba(176, 0, 33, 0.46);
+  color: #f1c7cd;
+}
+
+.sold_out,
+.archived,
+.cancelled {
+  color: rgba(233, 234, 234, 0.6);
+}

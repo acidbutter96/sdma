@@ -1,0 +1,88 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.section {
+  display: grid;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 20%),
+    linear-gradient(180deg, rgba(59, 0, 8, 0.18), rgba(5, 5, 5, 0)),
+    var(--color-panel-dark);
+  box-shadow: var(--shadow-panel);
+}
+
+.heroRow,
+.copy,
+.mediaCard,
+.storyCard {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.eyebrow,
+.storyMeta,
+.mediaCaption {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow,
+.mediaCaption {
+  color: var(--color-blood-red);
+}
+
+.storyMeta {
+  color: var(--color-blood-red);
+}
+
+.title {
+  margin: 0;
+  max-width: 11ch;
+  font-size: clamp(2.1rem, 5vw, 4rem);
+  line-height: 0.96;
+  text-transform: uppercase;
+}
+
+.description,
+.storyBody {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  padding-top: 0.5rem;
+}
+
+.media {
+  min-height: 20rem;
+}
+
+.storyGrid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.storyTitle {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.03;
+}
+
+@include respond-up(md) {
+  .heroRow {
+    grid-template-columns: minmax(0, 0.95fr) minmax(18rem, 0.85fr);
+    align-items: end;
+  }
+
+  .storyGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

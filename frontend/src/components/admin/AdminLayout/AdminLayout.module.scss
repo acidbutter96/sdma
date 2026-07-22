@@ -1,0 +1,29 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.shell {
+  min-height: 100vh;
+  display: grid;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 18%),
+    #060607;
+}
+
+.main {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.content {
+  padding: var(--space-lg);
+}
+
+@include respond-up(lg) {
+  .shell {
+    grid-template-columns: 18rem minmax(0, 1fr);
+  }
+
+  .content {
+    padding: var(--space-xl);
+  }
+}

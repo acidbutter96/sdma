@@ -1,0 +1,92 @@
+import type { CustomOrder } from "@/types/custom-order";
+
+export const customOrdersMock: CustomOrder[] = [
+  {
+    id: "custom-order-001",
+    clientName: "Luna Moura",
+    email: "luna@example.com",
+    phone: "+55 11 99999-1001",
+    instagram: "@luna.ritual",
+    city: "São Paulo",
+    pieceType: "harness",
+    budgetRange: "1000_2000",
+    description: "Harness editorial para palco com ferragens cromadas e encaixe mais agressivo.",
+    referenceLinks: ["https://example.com/editorial-1"],
+    sourceArtifactSlug: "harness-cromado",
+    status: "in_review",
+    statusHistory: [
+      {
+        id: "custom-order-history-001",
+        status: "new",
+        createdAt: "2026-06-15T13:00:00.000Z",
+        label: "Pedido recebido",
+      },
+      {
+        id: "custom-order-history-002",
+        status: "in_review",
+        createdAt: "2026-06-15T18:10:00.000Z",
+        label: "Curadoria em andamento",
+      },
+    ],
+    internalNotes: [
+      {
+        id: "custom-order-note-001",
+        body: "Cliente já sinalizou urgência para editorial no fim do mês.",
+        createdAt: "2026-06-15T18:12:00.000Z",
+        author: "Marina Curadoria",
+      },
+    ],
+    createdAt: "2026-06-15T13:00:00.000Z",
+  },
+  {
+    id: "custom-order-002",
+    clientName: "Victor Nox",
+    email: "victor@example.com",
+    phone: "+55 21 98888-2100",
+    instagram: "@v.nox",
+    city: "Rio de Janeiro",
+    pieceType: "headpiece",
+    budgetRange: "above_2000",
+    description: "Headpiece cenográfico com spikes e presença ritual para performance.",
+    referenceLinks: ["https://example.com/performance-headpiece"],
+    sourceArtifactSlug: "headpiece-ritual",
+    status: "budget_sent",
+    statusHistory: [
+      {
+        id: "custom-order-history-003",
+        status: "new",
+        createdAt: "2026-06-14T11:00:00.000Z",
+        label: "Pedido recebido",
+      },
+      {
+        id: "custom-order-history-004",
+        status: "budget_sent",
+        createdAt: "2026-06-14T16:30:00.000Z",
+        label: "Orçamento enviado",
+      },
+    ],
+    internalNotes: [],
+    createdAt: "2026-06-14T11:00:00.000Z",
+  },
+  {
+    id: "custom-order-003",
+    clientName: "Ana Rios",
+    email: "ana@example.com",
+    city: "Belo Horizonte",
+    pieceType: "corset",
+    budgetRange: "500_1000",
+    description: "Corset com leitura dark mais contida para evento fechado.",
+    referenceLinks: [],
+    status: "new",
+    statusHistory: [
+      {
+        id: "custom-order-history-005",
+        status: "new",
+        createdAt: "2026-06-16T09:00:00.000Z",
+        label: "Pedido recebido",
+      },
+    ],
+    internalNotes: [],
+    createdAt: "2026-06-16T09:00:00.000Z",
+  },
+];

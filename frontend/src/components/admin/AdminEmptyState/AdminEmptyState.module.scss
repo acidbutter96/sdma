@@ -1,0 +1,22 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.empty {
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.2rem;
+  @include panel-surface;
+}
+
+.title,
+.description {
+  margin: 0;
+}
+
+.title {
+  color: var(--color-bone-white);
+  text-transform: uppercase;
+}
+
+.description {
+  color: var(--color-muted-copy);
+}

@@ -1,0 +1,133 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.page {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.hero {
+  display: grid;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    radial-gradient(circle at top right, rgba(109, 0, 18, 0.24), transparent 30%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 26%),
+    linear-gradient(180deg, rgba(59, 0, 8, 0.3), rgba(5, 5, 5, 0.96));
+  box-shadow: var(--shadow-panel);
+}
+
+.heroCopy {
+  display: grid;
+  gap: var(--space-md);
+  align-content: start;
+}
+
+.eyebrow {
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  max-width: 13ch;
+  font-size: clamp(2.5rem, 6vw, 4.35rem);
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+.description,
+.mediaCaption,
+.blockBody,
+.closingLead {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.description {
+  max-width: 58ch;
+}
+
+.actions,
+.closingLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+}
+
+.heroMediaCard,
+.blockCard,
+.closingFrame {
+  border-radius: var(--radius-md);
+}
+
+.heroMediaCard {
+  align-content: start;
+}
+
+.heroMedia {
+  min-height: 20rem;
+}
+
+.mediaCaption {
+  max-width: 42ch;
+}
+
+.blockGrid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.blockCard {
+  min-height: 100%;
+}
+
+.blockIndex {
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.blockTitle {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.closing {
+  display: grid;
+  gap: var(--space-md);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(90deg, rgba(109, 0, 18, 0.12), transparent 30%),
+    rgba(255, 255, 255, 0.01);
+}
+
+.closingFrame {
+  @include panel-surface;
+  padding: var(--space-lg);
+}
+
+@include respond-up(md) {
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(18rem, 0.8fr);
+    align-items: stretch;
+  }
+
+  .blockGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .closing {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+}

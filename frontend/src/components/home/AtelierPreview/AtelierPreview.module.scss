@@ -1,0 +1,60 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.section {
+  display: grid;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    radial-gradient(circle at right top, rgba(109, 0, 18, 0.16), transparent 26%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 24%),
+    var(--color-panel-dark);
+  box-shadow: var(--shadow-panel);
+}
+
+.copy,
+.noteGrid {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.eyebrow,
+.noteTitle {
+  margin: 0;
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  max-width: 11ch;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+.description,
+.noteBody {
+  margin: 0;
+  max-width: 48ch;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.mediaCard {
+  align-content: start;
+}
+
+.media {
+  min-height: 18rem;
+}
+
+@include respond-up(md) {
+  .section {
+    grid-template-columns: minmax(0, 0.95fr) minmax(18rem, 1.05fr);
+    align-items: center;
+  }
+}

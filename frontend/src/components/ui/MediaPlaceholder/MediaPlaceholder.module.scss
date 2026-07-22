@@ -1,0 +1,98 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.media {
+  position: relative;
+  display: block;
+  min-height: 14rem;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 78%, rgba(109, 0, 18, 0.36), transparent 36%),
+    linear-gradient(180deg, rgba(59, 0, 8, 0.28), rgba(5, 5, 5, 0.92)),
+    #080708;
+  border: 1px solid var(--color-border-soft);
+  transform-origin: center;
+  transition:
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.media::before,
+.media::after {
+  content: "";
+  position: absolute;
+  inset: auto -10% 18% -10%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 201, 201, 0.28), transparent);
+  transform: rotate(-7deg);
+}
+
+.media::after {
+  inset: auto -10% 34% -10%;
+  transform: rotate(9deg);
+}
+
+.media::selection {
+  background: transparent;
+}
+
+.media:hover {
+  transform: scale(1.02);
+  border-color: rgba(176, 0, 33, 0.42);
+  box-shadow: 0 1.2rem 3rem rgba(0, 0, 0, 0.34);
+}
+
+.crossVertical,
+.crossHorizontal {
+  position: absolute;
+  background: rgba(201, 201, 201, 0.54);
+  border-radius: 999px;
+  transition:
+    opacity 0.5s ease,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.crossVertical {
+  width: 0.55rem;
+  height: 44%;
+  left: 50%;
+  top: 18%;
+  transform: translateX(-50%);
+}
+
+.crossHorizontal {
+  width: 26%;
+  height: 0.35rem;
+  left: 50%;
+  top: 34%;
+  transform: translateX(-50%);
+}
+
+.label {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-chrome-silver);
+  transition:
+    transform 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.35s ease;
+}
+
+.media:hover .crossVertical {
+  transform: translateX(-50%) scaleY(1.08);
+  opacity: 0.8;
+}
+
+.media:hover .crossHorizontal {
+  transform: translateX(-50%) scaleX(1.08);
+  opacity: 0.8;
+}
+
+.media:hover .label {
+  transform: translateY(-0.2rem);
+  color: var(--color-bone-white);
+}

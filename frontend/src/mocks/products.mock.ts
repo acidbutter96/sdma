@@ -1,0 +1,40 @@
+import type { Product } from "@/types/product";
+
+export const productsMock: Product[] = [
+  {
+    id: "product-1",
+    slug: "harness-cromado",
+    name: "Harness cromado",
+    description: "Couro preto / corrente / spike",
+    priceInCents: 48000,
+    images: ["/products/harness-cromado-01.jpg"],
+    available: true,
+    collectionSlug: "the-chains",
+    productType: "harness",
+    releasedAt: "2026-06-12T20:00:00.000Z",
+  },
+  {
+    id: "product-2",
+    slug: "choker-sangue",
+    name: "Choker sangue",
+    description: "Couro vermelho / argolas",
+    priceInCents: 26000,
+    images: ["/products/choker-sangue-01.jpg"],
+    available: true,
+    collectionSlug: "the-red-room",
+    productType: "collar",
+    releasedAt: "2026-06-14T20:00:00.000Z",
+  },
+  {
+    id: "product-3",
+    slug: "headpiece-ritual",
+    name: "Headpiece ritual",
+    description: "Spikes / ferragens / editorial",
+    priceInCents: 0,
+    images: ["/products/headpiece-ritual-01.jpg"],
+    available: false,
+    collectionSlug: "the-ritual",
+    productType: "headpiece",
+    releasedAt: "2026-06-10T20:00:00.000Z",
+  },
+];

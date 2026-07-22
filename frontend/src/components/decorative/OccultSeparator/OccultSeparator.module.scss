@@ -1,0 +1,29 @@
+.separator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.line {
+  width: 3.25rem;
+  height: 1px;
+  background: rgba(201, 201, 201, 0.26);
+  animation: occultShift 7s ease-in-out infinite;
+}
+
+.line:last-child {
+  animation-delay: 0.4s;
+}
+
+@keyframes occultShift {
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: scaleX(0.96);
+  }
+
+  50% {
+    opacity: 0.85;
+    transform: scaleX(1.04);
+  }
+}

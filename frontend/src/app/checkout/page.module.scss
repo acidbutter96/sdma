@@ -1,0 +1,45 @@
+@use "../../styles/abstracts/mixins" as *;
+
+.page,
+.header,
+.layout,
+.formPanel,
+.emptyState {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.page {
+  gap: var(--space-xl);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title,
+.description {
+  margin: 0;
+}
+
+.title {
+  color: var(--color-bone-white);
+  text-transform: uppercase;
+}
+
+.description {
+  color: var(--color-muted-copy);
+  line-height: 1.7;
+}
+
+@include respond-up(lg) {
+  .layout {
+    grid-template-columns: minmax(0, 1.2fr) minmax(20rem, 0.8fr);
+    align-items: start;
+  }
+}

@@ -1,0 +1,35 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.form {
+  display: grid;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  @include panel-surface;
+}
+
+.header,
+.body,
+.actions {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.title,
+.description {
+  margin: 0;
+}
+
+.title {
+  color: var(--color-bone-white);
+  text-transform: uppercase;
+}
+
+.description {
+  color: var(--color-muted-copy);
+  line-height: 1.7;
+}
+
+.actions {
+  grid-auto-flow: column;
+  justify-content: start;
+}

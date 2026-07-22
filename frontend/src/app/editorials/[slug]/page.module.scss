@@ -1,0 +1,73 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.page,
+.copy,
+.mediaCard,
+.grid,
+.panel {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.page {
+  gap: var(--space-xl);
+}
+
+.hero {
+  display: grid;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 20%),
+    linear-gradient(180deg, rgba(59, 0, 8, 0.18), rgba(5, 5, 5, 0)),
+    var(--color-panel-dark);
+  box-shadow: var(--shadow-panel);
+}
+
+.eyebrow,
+.meta,
+.panelTitle {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow,
+.panelTitle {
+  color: var(--color-blood-red);
+}
+
+.meta {
+  color: var(--color-chrome-silver);
+}
+
+.title,
+.relatedTitle {
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(2.3rem, 6vw, 4rem);
+  line-height: 0.95;
+}
+
+.body {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--color-muted-copy);
+}
+
+.media {
+  min-height: 18rem;
+}
+
+@include respond-up(md) {
+  .hero,
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

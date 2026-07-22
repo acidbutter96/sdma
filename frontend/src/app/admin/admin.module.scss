@@ -1,0 +1,153 @@
+@use "../../styles/abstracts/mixins" as *;
+
+.page,
+.section,
+.toolbar,
+.filters,
+.metricsGrid,
+.listGrid,
+.detailGrid,
+.noteForm,
+.noteList,
+.referenceList,
+.actionRow,
+.detailMeta,
+.loginShell,
+.loginCard {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.page {
+  gap: var(--space-xl);
+}
+
+.toolbar {
+  align-items: end;
+}
+
+.filters {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.metricsGrid,
+.listGrid {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.detailGrid {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.section {
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border-soft);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.actionRow {
+  grid-auto-flow: column;
+  justify-content: start;
+}
+
+.successMessage,
+.helperText,
+.detailMeta {
+  margin: 0;
+  color: var(--color-muted-copy);
+  line-height: 1.7;
+}
+
+.successMessage {
+  color: #d6ead9;
+}
+
+.detailMeta strong {
+  color: var(--color-bone-white);
+}
+
+.noteList,
+.referenceList {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--color-muted-copy);
+}
+
+.noteList li,
+.referenceList li {
+  line-height: 1.7;
+}
+
+.actionLink,
+.secondaryLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.875rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.actionLink {
+  border: 1px solid #b00021;
+  background: linear-gradient(180deg, #8e001b 0%, var(--color-blood-red) 100%);
+  color: var(--color-bone-white);
+}
+
+.secondaryLink {
+  border: 1px solid rgba(201, 201, 201, 0.4);
+  color: var(--color-bone-white);
+}
+
+.inlineSelect,
+.inlineTextarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--color-border-soft);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--color-bone-white);
+}
+
+.inlineTextarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.loginShell {
+  min-height: 100vh;
+  place-items: center;
+  padding: var(--space-lg);
+}
+
+.loginCard {
+  width: min(28rem, 100%);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 18%),
+    var(--color-panel-dark);
+}
+
+@include respond-up(md) {
+  .filters {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .metricsGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .listGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detailGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

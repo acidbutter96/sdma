@@ -1,0 +1,31 @@
+.divider {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.spike {
+  width: 0;
+  height: 0;
+  border-left: 0.35rem solid transparent;
+  border-right: 0.35rem solid transparent;
+  border-bottom: 0.9rem solid rgba(201, 201, 201, 0.22);
+  animation: spikeBreath 6s ease-in-out infinite;
+}
+
+.spike:nth-child(2n) {
+  animation-delay: 0.35s;
+}
+
+@keyframes spikeBreath {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: translateY(0);
+  }
+
+  50% {
+    opacity: 0.75;
+    transform: translateY(-2px);
+  }
+}

@@ -1,0 +1,57 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.filterGrid,
+.artifactGrid,
+.artifactCard,
+.cardHeader,
+.actions,
+.emptyState {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.media {
+  min-height: 14rem;
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(135deg, rgba(109, 0, 18, 0.22), transparent 45%),
+    rgba(255, 255, 255, 0.02);
+}
+
+.code,
+.meta {
+  margin: 0;
+  color: var(--color-chrome-silver);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.cardTitle,
+.cardBody {
+  margin: 0;
+}
+
+.cardTitle {
+  color: var(--color-bone-white);
+  font-size: 1.35rem;
+  text-transform: uppercase;
+}
+
+.cardBody {
+  color: var(--color-muted-copy);
+  line-height: 1.7;
+}
+
+@include respond-up(md) {
+  .filterGrid,
+  .artifactGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

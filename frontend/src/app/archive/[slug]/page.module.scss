@@ -1,0 +1,104 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.page,
+.mediaCard,
+.copy,
+.grid,
+.panel,
+.detailActions,
+.relatedSection,
+.relatedGrid,
+.relatedHeader {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.page {
+  gap: var(--space-xl);
+}
+
+.grid {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.hero {
+  display: grid;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 20%),
+    var(--color-panel-dark);
+  box-shadow: var(--shadow-panel);
+}
+
+.eyebrow,
+.meta,
+.panelTitle {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow,
+.panelTitle {
+  color: var(--color-chrome-silver);
+}
+
+.meta {
+  color: var(--color-blood-red);
+}
+
+.title,
+.relatedTitle {
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(2.3rem, 6vw, 4rem);
+  line-height: 0.95;
+}
+
+.body {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.requestLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.875rem;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid #b00021;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(180deg, #8e001b 0%, var(--color-blood-red) 100%);
+  color: var(--color-bone-white);
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@include respond-up(md) {
+  .hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .detailActions {
+    grid-template-columns: repeat(2, minmax(0, max-content));
+  }
+
+  .relatedGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

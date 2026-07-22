@@ -1,0 +1,42 @@
+@use "../../../styles/abstracts/mixins" as *;
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  display: grid;
+  gap: 1rem;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+.meta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-blood-red);
+}
+
+.title {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.body {
+  color: var(--color-muted-copy);
+  line-height: 1.7;
+}
+
+@include respond-up(md) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,20 @@
+# Node
+node_modules/
+package-lock.json
+.next/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+
+# Logs
+npm-debug.log*
+
+# Env
+.env
+
+# Local envs (keep out of git)
+.env.local
+.env.*.local
+.env.test
+.env.production

@@ -1,0 +1,76 @@
+@use "../../styles/abstracts/mixins" as *;
+
+.page {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.hero {
+  display: grid;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border-soft);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 20%),
+    var(--color-panel-dark);
+  box-shadow: var(--shadow-panel);
+}
+
+.copy,
+.noteCard,
+.card {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.eyebrow,
+.noteTitle,
+.meta {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow,
+.noteTitle {
+  color: var(--color-chrome-silver);
+}
+
+.meta {
+  color: var(--color-blood-red);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.3rem, 6vw, 4rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.description,
+.noteBody,
+.cardBody {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--color-muted-copy);
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+@include respond-up(md) {
+  .hero,
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
