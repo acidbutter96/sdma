@@ -5,3 +5,11 @@ package-lock.json
 .env.local
 .env
 .next/
+
+# design-sync
+.ds-sync/
+ds-bundle/
+.design-sync/.cache/
+.design-sync/learnings/
+.design-sync/node_modules
+.design-sync/scratch/
