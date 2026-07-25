@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x .design-sync/scripts/copy-closure.sh)",
+      "Bash(./.design-sync/scripts/copy-closure.sh)"
+    ]
+  }
+}
